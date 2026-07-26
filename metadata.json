@@ -1,0 +1,6 @@
+{
+  "name": "Auditly",
+  "description": "Website Audit Tool - Auditly",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

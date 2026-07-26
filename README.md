@@ -1,11 +1,63 @@
-<div align="center">
+# Auditly - Website Audit Tool
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Auditly is a website audit tool that analyzes any public website and provides a simple health report. It checks important website metrics and displays the results in a clean dashboard.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- Website Health Score
+- HTTP Status
+- Response Time
+- SEO Score
+- Accessibility Score
+- Page Title
+- Meta Description
+- H1 Detection
+- Missing Image ALT Detection
+- Word Count
+- PDF Report
+- JSON Export
+- Copy Report
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Tech Stack
 
-</div>
+- React.js
+- Tailwind CSS
+- Node.js
+- Express.js
+- Cheerio
+
+## Installation
+
+```bash
+npm install
+npm run dev
+```
+
+## API
+
+**POST** `/api/audit`
+
+Request
+
+```json
+{
+  "url": "https://example.com"
+}
+```
+
+## Design Decisions
+
+- Simple one-page interface
+- Dashboard-based report visualization
+- Graceful error handling
+
+## Error Handling
+
+- Invalid URL
+- Network Error
+- Timeout
+- Non-HTML Response
+
+## Built For
+
+Digital Heroes Internship Qualification Task
